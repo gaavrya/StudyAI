@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>StudyAI · Рабочее пространство</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/app.css" />
+    <script type="module" src="/js/app.js"></script>
+  </head>
+  <body>
+    <aside id="sidebar">
+      <div class="brand">
+        <span class="brandmark" data-icon="book"></span>Study<span>AI</span>
+      </div>
+      <button class="new" id="newChat">
+        <i data-icon="plus"></i>Новый чат
+      </button>
+      <label class="search"
+        ><i data-icon="search"></i
+        ><input id="search" placeholder="Поиск чатов" aria-label="Поиск чатов"
+      /></label>
+      <h2 class="section-label">История</h2>
+      <nav id="chats" aria-label="Сохранённые чаты"></nav>
+      <footer>
+        <button id="prefs"><i data-icon="settings"></i>Настройки</button
+        ><button id="theme"><i data-icon="sun"></i>Сменить тему</button>
+        <div class="connection">
+          <b id="lamp"></b><span id="connection">Проверка модели…</span>
+        </div>
+      </footer>
+    </aside>
+    <main>
+      <header>
+        <button
+          class="icon"
+          id="toggle"
+          title="Боковая панель"
+          aria-label="Боковая панель"
+        >
+          <i data-icon="panel"></i>
+        </button>
+        <div class="head-title">
+          <strong id="title">Новый чат</strong><small id="model"></small>
+        </div>
+        <button class="outline" id="openDocs">
+          <i data-icon="files"></i>Материалы <span id="count">0</span>
+        </button>
+      </header>
+      <div id="scroll">
+        <div id="welcome" class="canvas">
+          <div class="intro">
+            <div class="intro-text">
+              <div class="wordmark">Study<span>AI</span></div>
+              <h1>Диалог с вашими<br /><em>материалами</em></h1>
+              <p>
+                Загрузите учебные PDF и задавайте вопросы.<br />Ответы будут
+                сопровождаться ссылками на страницы.
+              </p>
+            </div>
+            <svg class="book-art" viewBox="0 0 180 150" aria-hidden="true">
+              <defs>
+                <g id="leaf">
+                  <path
+                    d="M13 48 Q45 41 82 72 Q112 44 156 35 L159 97 Q120 100 83 129 Q50 99 17 104 Z"
+                  />
+                  <path d="M82 72 L83 129" />
+                </g>
+              </defs>
+              <g
+                transform="rotate(-11 86 78)"
+                fill="var(--hero)"
+                stroke="currentColor"
+                stroke-width="1.2"
+              >
+                <use href="#leaf" y="1" />
+                <use href="#leaf" y="-3" />
+                <use href="#leaf" y="-7" />
+                <use href="#leaf" y="-11" />
+                <use href="#leaf" y="-15" />
+                <use href="#leaf" y="-19" />
+                <path
+                  d="M23 36 Q48 34 73 55 M24 43 Q49 41 73 62 M93 53 Q117 34 145 28 M93 61 Q119 41 145 36"
+                  fill="none"
+                />
+              </g>
+            </svg>
+          </div>
+          <h2>С чего начать</h2>
+          <div class="prompts">
+            <button
+              data-question="Какие основные понятия рассматриваются в документе?"
+            >
+              <i data-icon="book"></i><strong>Найти определения</strong
+              ><small>Ключевые понятия и термины</small>
+            </button>
+            <button data-question="Кратко изложи содержание материала.">
+              <i data-icon="list"></i><strong>Собрать конспект</strong
+              ><small>Главные мысли по пунктам</small>
+            </button>
+            <button data-question="Какие различия между описанными подходами?">
+              <i data-icon="compare"></i><strong>Сравнить подходы</strong
+              ><small>Сходства и различия</small>
+            </button>
+          </div>
+        </div>
+        <section class="canvas" id="messages" aria-label="Переписка"></section>
+      </div>
+      <div class="bottom canvas">
+        <form id="composer">
+          <textarea
+            id="question"
+            rows="2"
+            maxlength="3000"
+            aria-label="Вопрос по материалам"
+            placeholder="Задайте вопрос по материалам…"
+          ></textarea>
+          <div class="tools">
+            <button type="button" class="attach" id="attach">
+              <i data-icon="clip"></i>Прикрепить PDF</button
+            ><button
+              class="send icon"
+              id="send"
+              title="Отправить"
+              aria-label="Отправить"
+            >
+              <i data-icon="send"></i>
+            </button>
+          </div>
+        </form>
+        <small class="hint"
+          >Enter — отправить · Shift + Enter — новая строка</small
+        >
+      </div>
+    </main>
+    <dialog id="drawer">
+      <div class="dialoghead">
+        <h2>Материалы чата</h2>
+        <button class="icon close" aria-label="Закрыть">
+          <i data-icon="x"></i>
+        </button>
+      </div>
+      <button id="drop">
+        <i data-icon="files"></i><b>Добавить PDF</b
+        ><small id="uploadHint"></small>
+      </button>
+      <div id="documents"></div>
+    </dialog>
+    <dialog id="settings">
+      <div class="dialoghead">
+        <h2>Настройки</h2>
+        <button class="icon close" aria-label="Закрыть">
+          <i data-icon="x"></i>
+        </button>
+      </div>
+      <form id="config">
+        <label
+          >Провайдер<select id="provider">
+            <option value="ollama">Локальный · Ollama</option>
+            <option value="cloud">Облачный API</option>
+          </select></label
+        >
+        <p id="providerInfo"></p>
+        <label
+          >Количество фрагментов<input
+            id="topK"
+            type="number"
+            min="1"
+            max="15"
+            required /></label
+        ><label
+          >Температура<input
+            id="temperature"
+            type="number"
+            min="0"
+            max="2"
+            step="0.1"
+            required /></label
+        ><label
+          >Оформление<select id="appearance">
+            <option value="dark">Тёмное</option>
+            <option value="light">Светлое</option>
+          </select></label
+        ><button class="new">Сохранить</button>
+      </form>
+      <button class="outline" id="check">Проверить соединение</button>
+    </dialog>
+    <input
+      type="file"
+      accept=".pdf,application/pdf"
+      id="files"
+      multiple
+      hidden
+    />
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

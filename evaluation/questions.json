@@ -1,0 +1,389 @@
+[
+  {
+    "id": 1,
+    "split": "calibration",
+    "kind": "direct",
+    "question": "Как вычислить скалярное произведение?",
+    "expected": "Сумма попарных произведений координат.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "algebra.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "split": "calibration",
+    "kind": "paraphrase",
+    "question": "Почему редкий термин влияет на порядок выдачи?",
+    "expected": "Редкий термин получает больший вес в BM25.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "search.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "split": "calibration",
+    "kind": "direct",
+    "question": "Что такое Recall@k?",
+    "expected": "Доля релевантных страниц, найденных среди первых k.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "metrics.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "split": "calibration",
+    "kind": "semantic",
+    "question": "Переименованный конспект загрузили дважды. Как распознать копию?",
+    "expected": "Вычислить SHA-256 от содержимого в пределах чата.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "storage.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "split": "calibration",
+    "kind": "direct",
+    "question": "Как определяют номер источника?",
+    "expected": "Номер сопоставлен переданному фрагменту.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "search.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "split": "calibration",
+    "kind": "absent",
+    "question": "Какую ставку процента банк назначает для перевода?",
+    "expected": "Не указана.",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": 7,
+    "split": "calibration",
+    "kind": "absent",
+    "question": "Какую температуру выставить в духовке для хлеба?",
+    "expected": "Не указана.",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": 8,
+    "split": "calibration",
+    "kind": "absent",
+    "question": "Каким должен быть размер таблицы в гигабайтах?",
+    "expected": "Не указан.",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": 9,
+    "split": "calibration",
+    "kind": "absent",
+    "question": "В каком году разработали алгоритм BM25?",
+    "expected": "Не указан.",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": 10,
+    "split": "test",
+    "kind": "direct",
+    "question": "Чему равно скалярное произведение (1, 2) и (3, 4)?",
+    "expected": "11.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "algebra.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "Изменится ли сходство направлений, если увеличить все координаты вдвое?",
+    "expected": "Косинусная близость сохраняется.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "algebra.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "split": "test",
+    "kind": "semantic",
+    "question": "Какая характеристика центра устойчива к одному очень большому наблюдению?",
+    "expected": "Медиана.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "algebra.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "split": "test",
+    "kind": "direct",
+    "question": "Что учитывает BM25 помимо частоты слова внутри документа?",
+    "expected": "Длину документа и распространённость термина.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "search.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "split": "test",
+    "kind": "semantic",
+    "question": "Какие вычисления экономят при повторных вопросах к конспекту?",
+    "expected": "Векторы фрагментов получают заранее.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "search.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "Как читателю проследить происхождение утверждения?",
+    "expected": "Посмотреть выдержку и исходную страницу по ссылке.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "search.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "split": "test",
+    "kind": "direct",
+    "question": "Найдены две релевантные страницы из четырёх. Какова полнота?",
+    "expected": "0,5.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "metrics.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "split": "test",
+    "kind": "direct",
+    "question": "Чему равен обратный ранг при первом совпадении на четвёртом месте?",
+    "expected": "0,25.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "metrics.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "split": "test",
+    "kind": "semantic",
+    "question": "Чем опасно подбирать отсечку по примерам, на которых затем сдаётся отчёт?",
+    "expected": "Возникает оптимистичная оценка.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "metrics.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "Как избежать ситуации, когда деньги со счёта списаны, а получателю не зачислены?",
+    "expected": "Объединить обе операции в транзакцию.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "storage.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "split": "test",
+    "kind": "direct",
+    "question": "Что делает ON DELETE CASCADE?",
+    "expected": "Удаляет дочерние строки.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "storage.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "split": "test",
+    "kind": "direct",
+    "question": "Что является входом для SHA-256 при поиске дублей?",
+    "expected": "Байты файла.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "storage.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "split": "test",
+    "kind": "multi",
+    "question": "Как отличить поиск по словам от поиска близких по смыслу формулировок?",
+    "expected": "BM25 использует лексические совпадения, векторный поиск сравнивает числовые представления.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "search.pdf",
+        "page": 1
+      },
+      {
+        "document": "search.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "split": "test",
+    "kind": "multi",
+    "question": "Почему для двух релевантных страниц позиция первой и доля найденных дают разные оценки?",
+    "expected": "Обратный ранг учитывает первое совпадение, полнота учитывает все релевантные страницы.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "metrics.pdf",
+        "page": 1
+      },
+      {
+        "document": "metrics.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "split": "test",
+    "kind": "multi",
+    "question": "Как числовое представление вопроса сравнивают с материалом независимо от длин векторов?",
+    "expected": "Запрос и фрагменты кодируют энкодером, косинус делит скалярное произведение на произведение норм.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "search.pdf",
+        "page": 2
+      },
+      {
+        "document": "algebra.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "split": "test",
+    "kind": "semantic",
+    "question": "Why does changing the filename leave duplicate detection unaffected?",
+    "expected": "Хеш зависит от байтов, а не от имени.",
+    "answerable": true,
+    "relevant": [
+      {
+        "document": "storage.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "split": "test",
+    "kind": "absent",
+    "question": "Сколько слоёв в используемом энкодере?",
+    "expected": "В материалах сведений нет.",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": 27,
+    "split": "test",
+    "kind": "absent",
+    "question": "Какова площадь Австралии?",
+    "expected": "В материалах сведений нет.",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": 28,
+    "split": "test",
+    "kind": "absent",
+    "question": "Какая комиссия установлена при переводе между счетами?",
+    "expected": "В материалах сведений нет.",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": 29,
+    "split": "test",
+    "kind": "absent",
+    "question": "Какой пароль нужен для открытия учебного файла?",
+    "expected": "В материалах сведений нет.",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": 30,
+    "split": "test",
+    "kind": "absent",
+    "question": "Сколько студентов посещало лекцию по алгебре?",
+    "expected": "В материалах сведений нет.",
+    "answerable": false,
+    "relevant": []
+  }
+]

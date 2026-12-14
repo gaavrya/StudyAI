@@ -1,0 +1,1141 @@
+{
+  "top_k": 5,
+  "test_count": 21,
+  "answerable_test_count": 16,
+  "hit_rate_at_k": 1,
+  "recall_at_k": 0.96875,
+  "mrr_full_ranking": 1.0,
+  "mean_retrieval_ms": 6.629682545151029,
+  "threshold_from_calibration": 0.815725713968277,
+  "answerability_balanced_accuracy": 0.775,
+  "answerability_sensitivity": 0.75,
+  "answerability_specificity": 0.8,
+  "questions": [
+    {
+      "id": 1,
+      "split": "calibration",
+      "answerable": true,
+      "top_score": 0.8829617500305176,
+      "latency_ms": 6.474792025983334,
+      "top_k": [
+        {
+          "document": "algebra.pdf",
+          "page": 1,
+          "score": 0.8829617500305176
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 2,
+          "score": 0.8145987391471863
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.7850204706192017
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.7839925289154053
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.7836571335792542
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 2,
+      "split": "calibration",
+      "answerable": true,
+      "top_score": 0.8157508373260498,
+      "latency_ms": 5.762292072176933,
+      "top_k": [
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.8157508373260498
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 2,
+          "score": 0.8037422299385071
+        },
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.7985256910324097
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.7905437350273132
+        },
+        {
+          "document": "storage.pdf",
+          "page": 1,
+          "score": 0.7805641293525696
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 3,
+      "split": "calibration",
+      "answerable": true,
+      "top_score": 0.8739591240882874,
+      "latency_ms": 5.694999825209379,
+      "top_k": [
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.8739591240882874
+        },
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.7802208662033081
+        },
+        {
+          "document": "storage.pdf",
+          "page": 2,
+          "score": 0.7730586528778076
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 3,
+          "score": 0.7698048949241638
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 2,
+          "score": 0.7651305794715881
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 4,
+      "split": "calibration",
+      "answerable": true,
+      "top_score": 0.841891884803772,
+      "latency_ms": 5.822625011205673,
+      "top_k": [
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.841891884803772
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.8063934445381165
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.7988812327384949
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 1,
+          "score": 0.7966270446777344
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.7926873564720154
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 5,
+      "split": "calibration",
+      "answerable": true,
+      "top_score": 0.8333711624145508,
+      "latency_ms": 5.589375272393227,
+      "top_k": [
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.8333711624145508
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 2,
+          "score": 0.799851655960083
+        },
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.7826167345046997
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7820871472358704
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.780802309513092
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 6,
+      "split": "calibration",
+      "answerable": false,
+      "top_score": 0.8053973913192749,
+      "latency_ms": 5.868915934115648,
+      "top_k": [
+        {
+          "document": "storage.pdf",
+          "page": 1,
+          "score": 0.8053973913192749
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7791562080383301
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.7781777381896973
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 2,
+          "score": 0.7781334519386292
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.773018479347229
+        }
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "id": 7,
+      "split": "calibration",
+      "answerable": false,
+      "top_score": 0.7454955577850342,
+      "latency_ms": 5.767750088125467,
+      "top_k": [
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.7454955577850342
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7453690767288208
+        },
+        {
+          "document": "storage.pdf",
+          "page": 2,
+          "score": 0.7341323494911194
+        },
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.7331879734992981
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 2,
+          "score": 0.7319863438606262
+        }
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "id": 8,
+      "split": "calibration",
+      "answerable": false,
+      "top_score": 0.8157005906105042,
+      "latency_ms": 5.655709188431501,
+      "top_k": [
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.8157005906105042
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.8133131265640259
+        },
+        {
+          "document": "storage.pdf",
+          "page": 2,
+          "score": 0.8053531646728516
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.8044657111167908
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.7968528866767883
+        }
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "id": 9,
+      "split": "calibration",
+      "answerable": false,
+      "top_score": 0.8088451623916626,
+      "latency_ms": 5.636291112750769,
+      "top_k": [
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.8088451623916626
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7507522702217102
+        },
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.7422208189964294
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.7419412732124329
+        },
+        {
+          "document": "search.pdf",
+          "page": 2,
+          "score": 0.7391565442085266
+        }
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "id": 10,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8861278295516968,
+      "latency_ms": 5.819874815642834,
+      "top_k": [
+        {
+          "document": "algebra.pdf",
+          "page": 1,
+          "score": 0.8861278295516968
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 2,
+          "score": 0.8118884563446045
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.794928789138794
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 2,
+          "score": 0.7746735215187073
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7693403959274292
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 11,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8166335821151733,
+      "latency_ms": 5.752500146627426,
+      "top_k": [
+        {
+          "document": "algebra.pdf",
+          "page": 2,
+          "score": 0.8166335821151733
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 1,
+          "score": 0.7982046604156494
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.7961007952690125
+        },
+        {
+          "document": "search.pdf",
+          "page": 2,
+          "score": 0.7907875776290894
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.7855774164199829
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 12,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.7793951630592346,
+      "latency_ms": 5.813875235617161,
+      "top_k": [
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7793951630592346
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 2,
+          "score": 0.7789486050605774
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.777981698513031
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.770631730556488
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 2,
+          "score": 0.7626228928565979
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 13,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8984857201576233,
+      "latency_ms": 5.635416600853205,
+      "top_k": [
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.8984857201576233
+        },
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.803727924823761
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.8029590845108032
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7847483158111572
+        },
+        {
+          "document": "search.pdf",
+          "page": 2,
+          "score": 0.7844517230987549
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 14,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8115487098693848,
+      "latency_ms": 6.301749963313341,
+      "top_k": [
+        {
+          "document": "search.pdf",
+          "page": 2,
+          "score": 0.8115487098693848
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.8092820048332214
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.8035783171653748
+        },
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.8003303408622742
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.7960653305053711
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 15,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8106696605682373,
+      "latency_ms": 6.211332976818085,
+      "top_k": [
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.8106696605682373
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 3,
+          "score": 0.8075688481330872
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.7991557717323303
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 1,
+          "score": 0.7950847744941711
+        },
+        {
+          "document": "search.pdf",
+          "page": 2,
+          "score": 0.7914544343948364
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 16,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8801250457763672,
+      "latency_ms": 6.505249999463558,
+      "top_k": [
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.8801250457763672
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.813721239566803
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 2,
+          "score": 0.8112474679946899
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.808070957660675
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 1,
+          "score": 0.8026743531227112
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 17,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.9094018340110779,
+      "latency_ms": 6.558291148394346,
+      "top_k": [
+        {
+          "document": "metrics.pdf",
+          "page": 2,
+          "score": 0.9094018340110779
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.8016002774238586
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7870757579803467
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 2,
+          "score": 0.775453507900238
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 3,
+          "score": 0.7743473052978516
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 18,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8236053586006165,
+      "latency_ms": 6.590999662876129,
+      "top_k": [
+        {
+          "document": "metrics.pdf",
+          "page": 3,
+          "score": 0.8236053586006165
+        },
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.8155111074447632
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.8078510761260986
+        },
+        {
+          "document": "storage.pdf",
+          "page": 1,
+          "score": 0.8033192157745361
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7937926054000854
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 19,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8194953203201294,
+      "latency_ms": 7.6882923021912575,
+      "top_k": [
+        {
+          "document": "storage.pdf",
+          "page": 1,
+          "score": 0.8194953203201294
+        },
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.8120685815811157
+        },
+        {
+          "document": "storage.pdf",
+          "page": 2,
+          "score": 0.8069853782653809
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.7929131984710693
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 3,
+          "score": 0.7851851582527161
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 20,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8446846008300781,
+      "latency_ms": 9.078708011657,
+      "top_k": [
+        {
+          "document": "storage.pdf",
+          "page": 2,
+          "score": 0.8446846008300781
+        },
+        {
+          "document": "storage.pdf",
+          "page": 1,
+          "score": 0.7998170256614685
+        },
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.788726270198822
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.7860987186431885
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 3,
+          "score": 0.7855661511421204
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 21,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.856514573097229,
+      "latency_ms": 6.973917130380869,
+      "top_k": [
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.856514573097229
+        },
+        {
+          "document": "storage.pdf",
+          "page": 2,
+          "score": 0.792563259601593
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 3,
+          "score": 0.7904508113861084
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.787102997303009
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.7823580503463745
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 22,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.835858166217804,
+      "latency_ms": 7.292540743947029,
+      "top_k": [
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.835858166217804
+        },
+        {
+          "document": "search.pdf",
+          "page": 2,
+          "score": 0.827989935874939
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.8194089531898499
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 3,
+          "score": 0.8015195727348328
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.795900285243988
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 23,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8597187399864197,
+      "latency_ms": 7.507209200412035,
+      "top_k": [
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.8597187399864197
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 2,
+          "score": 0.8438973426818848
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 3,
+          "score": 0.8174999356269836
+        },
+        {
+          "document": "search.pdf",
+          "page": 2,
+          "score": 0.8163219094276428
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.8116967082023621
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 24,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8393757939338684,
+      "latency_ms": 7.6120831072330475,
+      "top_k": [
+        {
+          "document": "search.pdf",
+          "page": 2,
+          "score": 0.8393757939338684
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 1,
+          "score": 0.8318332433700562
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.8269286155700684
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.8110150098800659
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.8057150840759277
+        }
+      ],
+      "hit": 1,
+      "recall": 0.5,
+      "rr": 1.0
+    },
+    {
+      "id": 25,
+      "split": "test",
+      "answerable": true,
+      "top_score": 0.8046940565109253,
+      "latency_ms": 6.787874735891819,
+      "top_k": [
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.8046940565109253
+        },
+        {
+          "document": "storage.pdf",
+          "page": 2,
+          "score": 0.7738550305366516
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.7633810043334961
+        },
+        {
+          "document": "storage.pdf",
+          "page": 1,
+          "score": 0.7546488642692566
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.7517155408859253
+        }
+      ],
+      "hit": 1,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 26,
+      "split": "test",
+      "answerable": false,
+      "top_score": 0.8103616833686829,
+      "latency_ms": 6.501291878521442,
+      "top_k": [
+        {
+          "document": "search.pdf",
+          "page": 2,
+          "score": 0.8103616833686829
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 1,
+          "score": 0.7964272499084473
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.7745506763458252
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.7743940949440002
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7739927172660828
+        }
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "id": 27,
+      "split": "test",
+      "answerable": false,
+      "top_score": 0.7349297404289246,
+      "latency_ms": 6.171832792460918,
+      "top_k": [
+        {
+          "document": "algebra.pdf",
+          "page": 2,
+          "score": 0.7349297404289246
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 2,
+          "score": 0.7313715815544128
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7295499444007874
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.7275645136833191
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.7263829112052917
+        }
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "id": 28,
+      "split": "test",
+      "answerable": false,
+      "top_score": 0.815372109413147,
+      "latency_ms": 6.46204175427556,
+      "top_k": [
+        {
+          "document": "storage.pdf",
+          "page": 1,
+          "score": 0.815372109413147
+        },
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.7818977236747742
+        },
+        {
+          "document": "storage.pdf",
+          "page": 2,
+          "score": 0.7736583948135376
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7604894638061523
+        },
+        {
+          "document": "search.pdf",
+          "page": 2,
+          "score": 0.7602889537811279
+        }
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "id": 29,
+      "split": "test",
+      "answerable": false,
+      "top_score": 0.8233051896095276,
+      "latency_ms": 6.066584028303623,
+      "top_k": [
+        {
+          "document": "storage.pdf",
+          "page": 3,
+          "score": 0.8233051896095276
+        },
+        {
+          "document": "storage.pdf",
+          "page": 2,
+          "score": 0.7988058924674988
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.7935641407966614
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.7619655132293701
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 3,
+          "score": 0.7586916089057922
+        }
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "id": 30,
+      "split": "test",
+      "answerable": false,
+      "top_score": 0.7634150981903076,
+      "latency_ms": 5.89166721329093,
+      "top_k": [
+        {
+          "document": "algebra.pdf",
+          "page": 3,
+          "score": 0.7634150981903076
+        },
+        {
+          "document": "metrics.pdf",
+          "page": 1,
+          "score": 0.7567824721336365
+        },
+        {
+          "document": "search.pdf",
+          "page": 1,
+          "score": 0.7520213723182678
+        },
+        {
+          "document": "search.pdf",
+          "page": 3,
+          "score": 0.7468163371086121
+        },
+        {
+          "document": "algebra.pdf",
+          "page": 1,
+          "score": 0.7438061237335205
+        }
+      ],
+      "hit": null,
+      "recall": null,
+      "rr": null
+    }
+  ],
+  "method": "semantic",
+  "model": "intfloat/multilingual-e5-small",
+  "created_at": "2026-11-29T11:07:46.051216+00:00",
+  "versions": {
+    "PyMuPDF": "1.27.2.3",
+    "chromadb": "1.5.9",
+    "sentence-transformers": "5.7.0",
+    "torch": "2.15.0"
+  },
+  "input_sha256": {
+    "questions.json": "2ce8ff894eb3d9759156c48dede4f5df99064dad6e3e8e2da8f0cb1b76bd5258",
+    "algebra.pdf": "2ab4e2e22d23e00d92ae89a7d37691784659c8125afb4bb4ba1caa764bd39acb",
+    "metrics.pdf": "ae4b682eb634d60f2a6621b7c3e3f7935913410e57aeda821f86372dad10432e",
+    "search.pdf": "5731ab8e65c1b1d8ba4d5b47419e075b6d18b56ea765602957cc86bc6f6ac66a",
+    "storage.pdf": "218d705dce2de7007b77aeff473fd1a9c05a7b84df7e7fea1816edd7c416f237"
+  }
+}

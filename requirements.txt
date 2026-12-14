@@ -1,0 +1,20 @@
+# Web application
+fastapi>=0.116,<0.130
+starlette>=0.40,<1
+uvicorn>=0.30,<0.42
+pydantic>=2.7,<3
+pydantic-settings>=2.6,<3
+httpx[socks]>=0.27,<0.29
+python-multipart>=0.0.20,<0.1
+markdown-it-py>=3,<5
+bleach>=6.2,<7
+
+# PDF and semantic search
+pymupdf>=1.25.4,<1.28
+sentence-transformers>=5.1,<6
+transformers>=4.51,<5
+chromadb>=1.1,<1.6
+
+# Tests and evaluation plots
+pytest>=8,<10
+reportlab>=4.2,<5
